@@ -8,4 +8,5 @@ for practising
 |     2| Python    |
 |     3| SQL       |
 |     4| C         |
+|     5| Go        |
 </details>
